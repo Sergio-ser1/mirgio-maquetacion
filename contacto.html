@@ -8,6 +8,8 @@
     <link rel="icon" href="assets/img/simeon-logo-2.jpg" type="jpg">
     
     <link rel="stylesheet" href="assets/icons/all.min.css">
+
+    <link rel="stylesheet" href="assets/css/styles.css">
     
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -22,20 +24,79 @@
             
             <a href="index.html" class="logo-link">
                 <img src="assets/img/simeon-logo-2.jpg" alt="Premium Deluxe Motorsports logo" class="logo-img">
-                <span class="nombre de marca">Premium Deluxde Motorsports</span>
+                <span class="nombre-de-marca">Premium Deluxe Motorsports</span>
             </a>
 
-            <nav>
+            <nav>    
                 <ul>
                     <li><a href="index.html">Inicio</a></li>
-                    <li><a href="vehículos.html">Vehículos</a></li>
+                    <li><a href="vehiculos.html">Vehículos</a></li>
+                    <li><a href="galeria.html">Galería</a></li>
                     <li><a href="contacto.html">Contacto</a></li>
                 </ul>
-
             </nav>
 
         </header>
+        <main>
+            <section class="contacto-section">
+                <h1>Contacto</h1>
+                <p>Dejanos tu consulta y un asesor de Premium Deluxe Motorsport se pondrá en contacto.</p>
+                <form action="#" method="post" class="contacto-form">
+                    <div class="form-group">
+                        <label for="nombre">Nombre completo:</label>
+                        <input type="text" id="nombre" name="nombre" placeholder="Ej: Franklin Clinton" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="email">Correo electrónico:</label>
+                        <input type="email" id="email" name="email" placeholder="tu@correo.com" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="telefono">Teléfono:</label>
+                        <input type="tel" id="telefono" name="telefono" placeholder="Ej: +54 9 341 555-0199" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="motivo">Vehículo o motivo de consulta:</label>
+                        <select name="motivo" id="motivo" required>
+                            <option value="" disabled selected>Seleccioná una opción</option>
+                            <option value="Annis">Annis Elegy Retro Custom</option>
+                            <option value="Gauntlet">Bravado Gauntlet Classic</option>
+                            <option value="Coquette">Invetero Coquette</option>
+                            <option value="Calico">Karin Calico GTF</option>
+                            <option value="Sultan">Karin Sultan RS</option>
+                            <option value="Tailgater">Obey Tailgater S</option>
+                            <option value="Comet">Pfister Comet S2</option>
+                            <option value="Financiación">Consulta de financiación / Permuta</option>
+                        </select>
+                    </div>
+                    <fieldset>
+                        <legend>¿Cómo preferís que te contactemos?</legend>
+                        <div class="radio-options">
+                            <label for="contacto-wsp">
+                                <input type="radio" name="preferencia" id="contacto-wsp" value="whatsapp" checked>
+                                whatsapp
+                            </label>
+                            <label for="contacto-email">
+                                <input type="radio" name="preferencia" id="contacto-email" value="email">
+                                Correo electrónico
+                            </label>
+                            <label for="contacto-llamada">
+                                <input type="radio" name="preferencia" id="contacto-llamada" value="Llamada">
+                                Llamada telefónica
+                            </label>
+                        </div>
+                    </fieldset>
 
+                    <div class="form-group">
+                        <label for="comentarios">Comentarios:</label>
+                        <textarea name="comentarios" id="comentarios" rows="5" placeholder="Escribí tu consulta acá" required></textarea>
+                    </div>
+                    <div class="form-btn">
+                        <button type="submit" class="btn-submit">Enviar</button>
+                        <button type="reset" class="btn-reset">Limpiar</button>
+                    </div>
+                </form>
+            </section>
+        </main>
         <footer>
             <address class="footer-info">
                 <p>Power Street & Adam's Apple Blvd, Pillbox Hill, Los Santos</p>
@@ -45,7 +106,8 @@
             <nav aria-label="Navegación del pie de página">
                 <ul class="footer-nav">
                     <li><a href="index.html">Inicio</a></li>
-                    <li><a href="vehículos.html">Vehículos</a></li>
+                    <li><a href="vehiculos.html">Vehículos</a></li>
+                    <li><a href="galeria.html">Galería</a></li>
                     <li><a href="contacto.html">Contacto</a></li>
                 </ul>
             </nav>
