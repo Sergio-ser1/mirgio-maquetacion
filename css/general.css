@@ -1,0 +1,27 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  padding: 16px;
+}
+header,
+main,
+footer {
+  border: 2px solid #333;
+  padding: 16px;
+  margin-bottom: 16px;
+}
+header {
+  background-color: hwb(0 21% 79%);
+}
+
+main {
+  background-color: #ffffff;
+}
+
+footer {
+  background-color: hwb(0 21% 79%);
+  margin-bottom: 0;
+}
