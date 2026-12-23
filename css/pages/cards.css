@@ -1,26 +1,36 @@
 .vehiculos-section,
 main > section {
-  width: min(95%, 1320px);
-  margin: 32px auto;
-  color: #f3f4f6;
+  width: 100%;
+  max-width: none;
+  margin: 0;
+  padding: 32px clamp(20px, 4vw, 64px) 48px;
 }
 
+.vehiculos-section h1,
+.vehiculos-section h2,
+main > section h1,
 main > section h2 {
+  max-width: 1600px;
+  margin: 0 auto 20px;
   font-family: "VT323", monospace;
-  font-size: clamp(2rem, 5vw, 3rem);
+  font-size: clamp(2.1rem, 4.5vw, 3.1rem);
   letter-spacing: 0.03em;
-  margin-bottom: 16px;
   color: #181b22;
+  border-left: 4px solid #e11d48;
+  padding-left: 12px;
 }
 
 .cards-container {
-  display: flex;
-  flex-wrap: wrap;
-  gap: 20px;
+  width: 100%;
+  max-width: 1600px;
+  margin: 0 auto;
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 24px;
+  align-items: stretch;
 }
 
 .card {
-  flex: 1 1 280px;
   background-color: #181b22;
   border: 1px solid #2e3545;
   border-radius: 10px;
@@ -38,7 +48,7 @@ main > section h2 {
 .card-slider {
   position: relative;
   width: 100%;
-  height: 250px;
+  aspect-ratio: 16 / 10;
   overflow: hidden;
   background-color: #0f1115;
 }
@@ -49,26 +59,35 @@ main > section h2 {
   width: 100%;
   height: 100%;
   object-fit: cover;
-  opacity: 1;
-  animation: fadeCardSlide 8s infinite;
+  display: block;
+}
+
+.card-slider img:first-child {
+  z-index: 1;
 }
 
 .card-slider img:nth-child(2) {
-  animation-delay: 4s;
+  z-index: 2;
+  animation: swapCardPhoto 6s steps(1, end) infinite;
 }
 
-.card:hover .card-slider img {
+.card:hover .card-slider img:nth-child(2) {
   animation-play-state: paused;
 }
 
-@keyframes fadeCardSlide {
-  0%, 45% { opacity: 1; }
-  50%, 95% { opacity: 0; }
-  100% { opacity: 1; }
+@keyframes swapCardPhoto {
+  0%, 49%   { opacity: 0; }
+  50%, 100% { opacity: 1; }
+}
+
+.card-slider img:only-child {
+  position: static;
+  animation: none;
+  opacity: 1;
 }
 
 .card-body {
-  padding: 16px;
+  padding: 16px 18px 18px;
   display: flex;
   flex-direction: column;
   gap: 10px;
@@ -76,11 +95,13 @@ main > section h2 {
 }
 
 .card-body h3 {
+  margin: 0;
   font-size: 1.2rem;
   color: #ffffff;
 }
 
 .card-body p {
+  margin: 0;
   font-size: 0.93rem;
   line-height: 1.5;
   color: #a1a8b8;
@@ -107,8 +128,34 @@ main > section h2 {
   background-color: #be123c;
 }
 
-@media (min-width: 1024px) {
-  .card {
-    flex: 0 1 calc(33.333% - 14px);
+@media (max-width: 1024px) {
+  .cards-container {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
   }
+}
+
+@media (max-width: 640px) {
+  .cards-container {
+    grid-template-columns: 1fr;
+  }
+}
+
+main,
+.vehiculos-section,
+main > section,
+.cards-container {
+  max-width: none !important;
+}
+
+.vehiculos-section,
+main > section {
+  width: 100% !important;
+  padding-inline: clamp(16px, 3vw, 48px) !important;
+}
+
+.cards-container {
+  width: 100% !important;
+  display: grid !important;
+  grid-template-columns: repeat(3, minmax(0, 1fr)) !important;
+  gap: 24px !important;
 }
