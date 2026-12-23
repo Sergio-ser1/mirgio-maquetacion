@@ -4,24 +4,147 @@
 
 body {
   margin: 0;
-  padding: 16px;
+  padding: 0;
 }
 header,
 main,
 footer {
   border: 2px solid #333;
   padding: 16px;
-  margin-bottom: 16px;
+  margin-bottom: 10px;
 }
 header {
-  background-color: hwb(0 21% 79%);
+  background-color: #14171c;
+  border-bottom: 2px solid #e11d48;
+  padding: 12px 24px;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+}
+
+.logo-link {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  text-decoration: none;
+  color: #f3f4f6;
+  }
+
+.logo-img {
+  width: 56px;
+  height: 56px;
+  object-fit: cover;
+  border-radius: 6px;
+}
+
+.nombre-de-marca {
+  font-family: "VT323", monospace;
+  font-size: 1.8rem;
+  letter-spacing: 0.04em;
+  color: #ffffff;
+}
+
+header nav ul {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 20px;
+}
+
+header nav a {
+  text-decoration: none;
+  color: #d1d5db;
+  font-size: 1rem;
+  font-weight: 500;
+  padding: 6px 8px;
+  border-bottom: 2px solid transparent;
+  transition: color 0.2s ease, border-color 0.2s ease;
+}
+
+header nav a:hover,
+header nav a:focus-visible {
+  color: #ffffff;
+  border-bottom-color: #e11d48;
 }
 
 main {
-  background-color: #ffffff;
+  background-color: transparent;
+  border: none;
+  margin-bottom: 0;
+  padding: 0;
 }
 
 footer {
-  background-color: hwb(0 21% 79%);
+  background-color: #14171c;
+  border-top: 2px solid #e11d48;
+  border-bottom: none;
+  color: #d1d5db;
+  padding: 14px 20px;
   margin-bottom: 0;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  gap: 8px;
+  font-size: 0.85rem;
 }
+
+.footer-info {
+  font-style: normal;
+  line-height: 1.35;
+  color: #a1a8b8;
+}
+
+.footer-info p {
+  margin: 0;
+}
+
+.footer-nav,
+.footer-social {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 6px 16px;
+}
+
+.footer-nav a,
+.footer-social a {
+  text-decoration: none;
+  color: #d1d5db;
+  transition: color 0.2s ease;
+}
+
+.footer-nav a:hover,
+.footer-nav a:focus-visible,
+.footer-social a:hover,
+.footer-social a:focus-visible {
+  color: #ffffff;
+}
+
+.footer-social {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 16px 24px;
+}
+
+.footer-social a {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+}
+
+footer > p {
+  margin: 0;
+  font-size: 0.78rem;
+  color: #6b7280;
+}
+
