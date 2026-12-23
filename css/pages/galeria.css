@@ -1,16 +1,14 @@
-.galeria-section,
-main > section {
-  width: min(92%, 1200px);
-  margin: 32px auto;
+.galeria-section {
+  width: min(94%, 1360px);
+  margin: 32px auto 48px;
   color: #f3f4f6;
 }
 
-.galeria-section h2,
-main > section h2,
-main h1 {
+.galeria-section h1 {
   color: #14171c;
   border-left: 4px solid #e11d48;
   padding-left: 12px;
+  margin-bottom: 20px;
 }
 
 .galeria-grid,
